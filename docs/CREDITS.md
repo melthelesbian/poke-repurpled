@@ -28,6 +28,7 @@ I couldn't have made this hack without the help of [Luna](https://github.com/Jus
 * Move information and description display during move learning adapted from Luna's [Ancient Johto](https://github.com/JustRegularLuna/ancient-johto)
 * Move Relearner & Deleter adapted from code originally from Luna's [Red++](https://github.com/JustRegularLuna/rpp-backup) and the specific implementation by CrZ-Shadows in [Yellow Legacy](https://github.com/cRz-Shadows/Pokemon_Yellow_Legacy/)
 * Some SGB Palette information sourced from jojobear13 & Dracrius via [Shin Pokémon Red](https://github.com/jojobear13/shinpokered)
+* [TheBostonConstellations (Monstarules)](https://github.com/TheBostonConstellation) - fixed the bug with the movement script in Pallet Town.
 
 ## SPRITE CREDITS
 
